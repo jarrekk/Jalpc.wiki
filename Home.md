@@ -1,1 +1,3 @@
-Welcome to the Jalpc wiki!
+# Welcome to the Jalpc wiki!
+
+## Features
