@@ -1,4 +1,6 @@
 ##  <a name="change-log"></a>Change Log
+* v1.1.3
+  * add carousel switches for index & blog pages
 * v1.1.2
   * purify style.css
 * v1.1.1
