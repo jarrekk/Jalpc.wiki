@@ -5,3 +5,4 @@
 
 * [Change Log](https://github.com/jarrekk/Jalpc/wiki/Change-Log)
 * [Contributors](https://github.com/jarrekk/Jalpc/wiki/Contributors)
+* [Thanks to the following](https://github.com/jarrekk/Jalpc/wiki/Thanks-to-the-following)
