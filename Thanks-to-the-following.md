@@ -11,3 +11,4 @@
 * [colors](https://github.com/marak/colors.js/)
 * [Font Awesome](http://fontawesome.io/icons/)
 * [Font Mfizz](http://fizzed.com/oss/font-mfizz)
+* [jekyll compress html](https://github.com/penibelst/jekyll-compress-html)
