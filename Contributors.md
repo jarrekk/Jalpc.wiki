@@ -6,3 +6,4 @@
 * [remimarenco](https://github.com/remimarenco)
 * [hjfzxc](https://github.com/hjfzxc)
 * [andyperlitch](https://github.com/andyperlitch)
+* [Atlas7](https://github.com/Atlas7)
