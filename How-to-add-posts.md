@@ -1,4 +1,4 @@
-If you want to add a post at this theme, you need to create a **\*.md** file at `_posts` directory. **\*.md** file has a metadata like this:
+If you want to add a post at this theme, you need to create a **\yyyy-mm-dd-*.md** file at `_posts` directory. **\yyyy-mm-dd*.md** file has a metadata like this:
 
 ```
 ---
